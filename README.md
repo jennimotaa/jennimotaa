@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👋 Prazer, eu sou a **Carrie Jenniffer Alves Mota**
-### 🎨 Designer | 📊 Marketing Digital | 📈 Estudante de Dados
+### 🎨 Designer | 📊 Marketing Digital | 📈 Instrutora de Dados
 
 ✨ Unindo criatividade + análise para transformar dados em soluções inteligentes.
 
