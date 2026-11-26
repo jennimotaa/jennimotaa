@@ -1,0 +1,153 @@
+<!-- BANNER DINÂMICO E SÓBRIO -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=180&section=header&text=Carrie%20Mota&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Instrutora%20de%20Dados%20%7C%20Analista%20de%20Dados%20%7C%20Marketing%20%26%20Web%20Analytics&descSize=16&descAlignY=62&descColor=CBD5E1" width="100%" alt="Banner Carrie Mota" />
+</div>
+
+<!-- SUBTÍTULO DINÂMICO (TYPING SVG) -->
+<div align="center">
+  <a href="https://github.com/jennimotaa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1000&color=0284C7&center=true&vCenter=true&width=780&lines=Transformando+dados+brutos+em+decis%C3%B5es+estrat%C3%A9gicas+de+neg%C3%B3cio;Formando+novos+profissionais+de+dados+com+did%C3%A1tica+e+pr%C3%A1tica+real;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+Excel+Avan%C3%A7ado+%E2%80%A2+Automa%C3%A7%C3%A3o+%E2%80%A2+IA+Generativa" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- BOTÕES DE AÇÃO INTUITIVOS (CONTATO E REDES) -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/jenniffermota" target="_blank">
+    <img src="https://img.shields.io/badge/Conectar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/jennimotaa?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Explorar_Reposit%C3%B3rios-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" />
+  </a>
+  <a href="#-projetos-em-destaque">
+    <img src="https://img.shields.io/badge/Ver_Portf%C3%B3lio_Pr%C3%A1tico-0284C7?style=for-the-badge&logo=databricks&logoColor=white" alt="Portfólio" />
+  </a>
+  <a href="#-vamos-conversar">
+    <img src="https://img.shields.io/badge/Falar_Comigo-0F766E?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contato" />
+  </a>
+</div>
+
+<br/>
+
+<!-- BARRA DE NAVEGAÇÃO RÁPIDA (ÂNCORAS INTERNAS) -->
+<div align="center">
+  <p>
+    <a href="#-sobre-mim">Sobre Mim</a> •
+    <a href="#-atua%C3%A7%C3%A3o-dupla-instru%C3%A7%C3%A3o--an%C3%A1lise">Instrução & Análise</a> •
+    <a href="#-stack-tecnol%C3%B3gica">Stack Técnica</a> •
+    <a href="#-soft-skills--lideran%C3%A7a">Soft Skills</a> •
+    <a href="#-projetos-em-destaque">Projetos</a> •
+    <a href="#-trajet%C3%B3ria--forma%C3%A7%C3%A3o">Trajetória</a>
+  </p>
+</div>
+
+---
+
+## 💡 Sobre Mim
+
+Sou **Instrutora de Dados** e **Analista de Dados** com forte orientação a negócios, automação e educação tecnológica. Minha missão é conectar o rigor técnico da análise de dados à clareza estratégica que empresas e equipes precisam para tomar decisões seguras — seja estruturando pipelines, dashboards e métricas, seja conduzindo turmas do zero ao domínio prático das ferramentas.
+
+* 🎓 **Educação & Mentoria em Dados:** Atuo como **Instrutora Assistente** no bootcamp de Análise de Dados da **Generation Brasil**, conduzindo aulas síncronas via Microsoft Teams para turmas de até 50 alunos adultos, cobrindo SQL, Python, Google Colab, Excel, Power BI, estatística, visualização de dados, Git/GitHub e desenvolvimento comportamental.
+* 📊 **Inteligência Analítica & Negócios:** Experiência prática em **Análise de Dados, Business Intelligence, Marketing & Web Analytics**, modelagem de indicadores (KPIs), automação de processos com Python e Google Apps Script, além de gestão operacional e campanhas digitais na **Consumilhas**.
+* 🧠 **Visão Multidisciplinar:** Trajetória sólida que integra tecnologia, desenvolvimento web, ensino técnico e gestão — garantindo empatia com o usuário final, comunicação objetiva com stakeholders e didática de alto impacto.
+
+---
+
+## 🎯 Atuação Dupla: Instrução & Análise
+
+| Pilar de Atuação | Como eu gero valor na prática |
+| :--- | :--- |
+| **👩‍🏫 Instrutora de Dados & Mentoria Técnica** | • Condução de aulas síncronas dinâmicas, engajadoras e estruturadas por objetivos.<br>• Tradução de conceitos complexos (modelagem relacional, DAX, estatística, lógica em Python) em passos claros e aplicáveis.<br>• Criação de roteiros didáticos, laboratórios práticos progressivos no Google Colab e materiais de apoio.<br>• Acompanhamento individual e em grupo, revisão de código, preparação para apresentações técnicas e *pitch* de projetos. |
+| **📈 Analista de Dados & BI** | • Extração, limpeza, tratamento e integração de dados (ETL) de múltiplas fontes e APIs.<br>• Modelagem de dados (Star Schema) e construção de dashboards interativos e executivos no Power BI.<br>• Automação de rotinas analíticas com Python, SQL e Google Apps Script para eliminar retrabalho.<br>• Análise de funil, conversão, performance de campanhas e métricas de Marketing & Web Analytics. |
+
+---
+
+## 🛠️ Stack Tecnológica
+
+<div align="center">
+
+### Bancos de Dados & Linguagens
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8)
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8)
+![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8)
+
+### Análise, Ciência de Dados & Visualização
+![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=38BDF8)
+![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=38BDF8)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1E293B?style=flat-square&logo=python&logoColor=38BDF8)
+![Seaborn](https://img.shields.io/badge/Seaborn-1E293B?style=flat-square&logo=python&logoColor=38BDF8)
+![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=38BDF8)
+![Google Colab](https://img.shields.io/badge/Google_Colab-1E293B?style=flat-square&logo=googlecolab&logoColor=38BDF8)
+![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=flat-square&logo=powerbi&logoColor=38BDF8)
+![Excel Avançado](https://img.shields.io/badge/Excel_Avan%C3%A7ado_&_VBA-1E293B?style=flat-square&logo=microsoftexcel&logoColor=38BDF8)
+
+### Automação, Web, Versionamento & IA
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-0F172A?style=flat-square&logo=google&logoColor=38BDF8)
+![Power Apps](https://img.shields.io/badge/Power_Apps-0F172A?style=flat-square&logo=powerapps&logoColor=38BDF8)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=38BDF8)
+![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8)
+![WordPress](https://img.shields.io/badge/WordPress-0F172A?style=flat-square&logo=wordpress&logoColor=38BDF8)
+![Prompt Engineering](https://img.shields.io/badge/IA_Generativa_&_Prompts-0F172A?style=flat-square&logo=openai&logoColor=38BDF8)
+
+</div>
+
+<!-- DETALHAMENTO INTERATIVO (EXPANSÍVEL) -->
+<details>
+  <summary><b>🔍 Clique para expandir o detalhamento técnico por competência</b></summary>
+  <br/>
+  <ul>
+    <li><b>SQL & Engenharia de Consultas:</b> Joins complexos, CTEs, Window Functions, subconsultas, agregações, normalização, modelagem relacional e administração via MySQL Workbench, PostgreSQL e SQLite.</li>
+    <li><b>Python para Dados & Automação:</b> Manipulação e limpeza de datasets com Pandas e NumPy, análise exploratória (EDA), visualização estatística com Matplotlib/Seaborn, consumo de APIs REST com Requests e criação de web apps interativos com Streamlit.</li>
+    <li><b>Business Intelligence (Power BI & Excel):</b> Tratamento ETL no Power Query, modelagem dimensional (Star Schema), medidas avançadas em DAX, storytelling visual no Power BI Service, além de Excel Avançado com Tabelas Dinâmicas, Slicers e automação em VBA.</li>
+    <li><b>Integração & Ecossistema Web:</b> Desenvolvimento de APIs leves com Google Apps Script (<code>GET</code>/<code>POST</code> JSON) integradas ao Google Sheets e Google Colab, versionamento colaborativo com Git/GitHub e estruturação web (HTML5, CSS3, JS, PHP, WordPress).</li>
+    <li><b>Design de Informação & Produtividade:</b> Prototipação e comunicação visual com Figma/Canva, Adobe Photoshop, Illustrator, CorelDRAW e documentação estruturada no Notion.</li>
+  </ul>
+</details>
+
+---
+
+## 🤝 Soft Skills & Liderança
+
+| Competência | Aplicação no Dia a Dia |
+| :--- | :--- |
+| **🗣️ Didática & Comunicação Assertiva** | Capacidade de adaptar a linguagem técnica para diferentes níveis de maturidade — desde iniciantes em transição de carreira até gestores e executivos. |
+| **🧭 Pensamento Analítico & Crítico** | Foco em formular as perguntas certas antes de abrir o código, validando premissas, qualidade dos dados e impacto real no negócio. |
+| **📋 Organização & Gestão de Processos** | Planejamento minucioso de cronogramas, roteiros de aula, documentação de pipelines e padronização de entregas. |
+| **🤗 Empatia, Escuta Ativa & Mentoria** | Criação de ambientes psicologicamente seguros em sala de aula, incentivando a participação, a autonomia e a confiança técnica dos alunos. |
+| **⚡ Adaptabilidade & Resolução de Problemas** | Postura investigativa e calma diante de bugs, mudanças de escopo ou desafios operacionais complexos. |
+
+---
+
+## 🚀 Projetos em Destaque
+
+| Projeto | Descrição & Impacto | Tecnologias | Ação |
+| :--- | :--- | :--- | :--- |
+| **✈️ SkyCargo — Torre de Controle Logístico** | Sistema de monitoramento logístico na aviação em tempo real, integrando dados de voos e condições meteorológicas para apoio operacional. Apresentado no evento de contratação *First Santander GenDay*. | `Python` `MySQL` `APIs (ADS-B & Open-Meteo)` `Power BI` | [Ver no GitHub ↗](https://github.com/jennimotaa) |
+| **💰 Sistema ETL de Gestão Financeira** | Pipeline completo de ponta a ponta conectando captura estruturada, tratamento automatizado, persistência relacional e painel analítico de indicadores financeiros. | `Python` `Google Colab` `SQLite` `Google Sheets` `Power BI` | [Ver no GitHub ↗](https://github.com/jennimotaa) |
+| **🛫 Buscador & Comparador de Voos** | Aplicação web interativa para pesquisa, filtragem e comparação dinâmica de tarifas aéreas com foco em experiência do usuário e tomada de decisão rápida. | `Python` `Streamlit` `Pandas` `GitHub` | [Ver no GitHub ↗](https://github.com/jennimotaa) |
+| **🔗 Integração API JSON (Colab + Apps Script)** | Arquitetura de transmissão e consulta de registros JSON via requisições `POST` e `GET`, transformando planilhas em bases integradas a scripts Python. | `Python` `Google Apps Script` `REST API` `JSON` | [Ver no GitHub ↗](https://github.com/jennimotaa) |
+| **📊 Dados com Colab** | Repositório educacional e prático com notebooks estruturados de análise exploratória, manipulação de dados e exercícios progressivos. | `Python` `Google Colab` `Pandas` `SQL` | [Ver Repositório ↗](https://github.com/jennimotaa/Dados_com_Colab) |
+
+---
+
+## 🧭 Trajetória & Formação
+
+<details open>
+  <summary><b>💼 Experiência Profissional</b></summary>
+  <br/>
+  <ul>
+    <li><b>Instrutora Assistente — Programa Analista de Dados | Generation Brasil</b><br/>
+    <i>Condução de aulas síncronas (Microsoft Teams) para coortes de até 50 alunos adultos, ensino prático de SQL, Python, Google Colab, Excel, Power BI, Git/GitHub, estatística, visualização de dados e soft skills, além de mentoria de projetos integradores.</i></li>
+    <li><b>Co-fundadora & Consultora de Experiência / Analytics | Consumilhas</b><br/>
+    <i>Gestão operacional, análise de cotações, reservas nacionais e internacionais, seguros e gestão de campanhas digitais pagas orientadas por métricas.</i></li>
+    <li><b>Trajetória Prévia em Tecnologia & Ensino</b><br/>
+    <i>Atuação como Web Designer & Desenvolvedora Full-Solution (autônoma), Instrutora de Tecnologia (OnByte Formação Profissional — programação, web design, game design e AutoCAD) e Web Designer Sênior (MacroIdeias).</i></li>
+  </ul>
+</details
